@@ -9,12 +9,12 @@ Eksemplerne er også grundlag for flere lærebøger, som vi også bruger i under
 <https://www.nostarch.com/arduinohandbook>
 
 ## Basics
-+ ([Bare Minimum)(BareMinimum))
-+ Blink 
-+ Analog Read Serial
-+ Digital Read Serial
-+ Fade
-+ Read Analog Voltage
++ ([[Bare Minimum]])
++ [[Blink]]
++ [[Analog Read Serial]]
++ [[Digital Read Serial]]
++ [[Fade]]
++ [[Read Analog Voltage]]
 
 
 
