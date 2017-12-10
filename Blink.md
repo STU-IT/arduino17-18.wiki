@@ -2,7 +2,8 @@
 
 ## Build: 
 ![](https://www.arduino.cc/en/uploads/Tutorial/ExampleCircuit_bb.png)
-Denne meget simple opgave kan lves med bare _en_ lysdiode. På billedet over over er der også en modstand, men den behøver vi ikke, for den er faktisk indbygget, netop i pin 13.   
+![blink circuit]()
+Denne meget simple opgave kan laves med bare _en_ lysdiode. På billedet over over er der også en modstand, men den behøver vi ikke, for den er faktisk indbygget, netop i pin 13.   
 Du skal bare sætte lysdiodens cathode (det længste ben) direkte i digital pin 13, og den korte, anoden i `GND`lige ved siden af.
 
 Jeg ved ikke hvorfor den modstanden er med på billedet?
