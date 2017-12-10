@@ -20,5 +20,24 @@ void setup() {
 #define LED_BUILTIN 13
 ```
 
+Når systemet (Arduiono'en) er klar kører `loop()` hele tiden. Egentlig er det den indbyggede `boot-loader`der kalder `loop()` igen og igen og igen, for evigt.
+
+Vi skal buge den til at tende og slukke lydioden.
+
+Først sætter vi `LED_BUILTIN` til `HIGH`, venter et sekund, og sætter den til `LOW`, og venter lidt igen. 
+
+```
+void loop() {
+  digitalWrite(LED_BUILTIN, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(1000);                       // wait for a second
+  digitalWrite(LED_BUILTIN, LOW);    // turn the LED off by making the voltage LOW
+  delay(1000);                       // wait for a second
+}
+```
 
 __Sketch Sorce:__ [Blink.ino](https://github.com/STU-IT/arduino17-18/blob/master/distro_examples/01.Basics/Blink/Blink.ino)  
+
+
+Prøv at ændre vente tiderne til noget kortere, noget der uens.
+Kan du få den til at morse S.O.S? [link til morse](https://da.wikipedia.org/wiki/Morsealfabet)
+
