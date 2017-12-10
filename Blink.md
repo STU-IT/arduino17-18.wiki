@@ -38,6 +38,6 @@ void loop() {
 __Sketch Sorce:__ [Blink.ino](https://github.com/STU-IT/arduino17-18/blob/master/distro_examples/01.Basics/Blink/Blink.ino)  
 
 
-Prøv at ændre vente tiderne til noget kortere, noget der uens.
+Prøv at ændre ventetiderne til noget kortere, noget der uens.
 Kan du få den til at morse S.O.S? [link til morse](https://da.wikipedia.org/wiki/Morsealfabet)
 
