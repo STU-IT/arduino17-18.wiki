@@ -6,3 +6,4 @@ Idéen er at sætte ledninger på en mus, så Arduinoen kan slutte strømmen, de
 
 # Build up
 ![fritzing](https://raw.githubusercontent.com/STU-IT/arduino17-18/master/projekter/auto+cookie+cliker/build_bb.svg)
+![fritzing](https://raw.githubusercontent.com/STU-IT/arduino17-18/master/projekter/auto+cookie+cliker/build_bb.png)
