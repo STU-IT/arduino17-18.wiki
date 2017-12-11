@@ -9,7 +9,7 @@ Idéen er at sætte ledninger på en mus, så Arduinoen kan slutte strømmen, de
 
 ## Program kode
 Her er ´Price of War`s kode fra youtube, med små ændringer.
-```
+``` c++
 #define MOUSE_PIN 3
 
 void setup() {
