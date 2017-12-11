@@ -6,3 +6,4 @@
 [[Automatisk CookieClicker]]
 
 # links
+[[Hardware drivere]]
