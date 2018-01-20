@@ -12,10 +12,10 @@ Versioner af bilen
         1. Speed sensor
         1. Gyro/accelerometer
         1. kompas
-    1.  Ægte GeoPos med GPS og radio triangulering
+    1.  Ægte GeoPos med 
+        1. GPS og 
+        1. radio triangulering
  1. hestetrukket
-
-
 
 
 Se også:
