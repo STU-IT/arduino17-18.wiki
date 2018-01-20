@@ -1,3 +1,6 @@
+![](https://arduinotech.dk/wp-content/uploads/2013/10/Samrt_car_01-300x300.jpg)
+![](https://arduinotech.dk/wp-content/uploads/2013/10/Robot-Smart-Car-2WD-200x140.jpg)
+
 Købt hos [ArduinoTech](https://arduinotech.dk/shop/robot-2wd-smart-car/)
 
 Tutorials
