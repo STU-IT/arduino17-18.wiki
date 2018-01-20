@@ -2,4 +2,4 @@
 
 Se [lidt underlig kinesisk info](http://www.deek-robot.com/productShow.asp?id=17)
 
-Den er sikkert kompatibel til [denne anden controller]
+Den er sikkert kompatibel til [[l298n dual motor controller]]
