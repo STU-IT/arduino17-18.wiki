@@ -2,4 +2,4 @@
 <http://electronicshobbyists.com/controlling-dc-motors-arduino-arduino-l298n-tutorial/>   
 <http://www.instructables.com/id/Control-DC-and-stepper-motors-with-L298N-Dual-Moto/>   
 
-Note: Hvis power input 
+Note: Hvis power input, til venstre, er under 12v, yder den 5 volt på power tilslutningen til højre-
