@@ -8,6 +8,11 @@ Versioner af bilen
     1.  Line tracker med speed sensor
  3. Forhindringsundvigelse (Obstacle avoidance)
  4. geopos
+    1.  Tilnærmet geopos med 
+        1. Speed sensor
+        1. Gyro/accelerometer
+        1. kompas
+    1.  Ægte GeoPos med GPS og radio triangulering
  1. hestetrukket
 
 
