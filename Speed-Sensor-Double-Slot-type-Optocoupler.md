@@ -3,3 +3,7 @@
 
 Købt hos [ArduinoTech](https://arduinotech.dk/shop/speed-sensor-double-slot-type-optocoupler/)
 
+Tutorial
+* https://dronebotworkshop.com/robot-car-with-speed-sensors/
+
+
