@@ -3,7 +3,9 @@
 [[Blink]]
 
 # projektopgaver
-[[Automatisk CookieClicker]]
+[[Automatisk CookieClicker]]  
+[[Den Selvkørende Bil]]  
+[[Balistic Chronometer]]  
 
 # links
 [[Hardware drivere]]
