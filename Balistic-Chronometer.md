@@ -5,7 +5,7 @@
 ## Konstruktion
 
 ## Elektronik layout
-![](https://raw.githubusercontent.com/STU-IT/arduino17-18/master/projekter/balistic%20chronograph/alphacharlies%20design_3b__bb.svg)
+![](https://github.com/STU-IT/arduino17-18/blob/master/projekter/balistic%20chronograph/alphacharlies%20design_3b__bb.png)
 
 ## Diagram
 
