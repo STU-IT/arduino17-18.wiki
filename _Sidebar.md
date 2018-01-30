@@ -8,7 +8,7 @@
 [[Balistic Chronometer]]  
 
 # Breakout boards
-[[Deek Motor Controller]]
+[[Deek Motor Controller]]   
 [[l298n dual motor controller]]
 
 
